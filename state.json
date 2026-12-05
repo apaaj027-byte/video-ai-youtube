@@ -77,5 +77,45 @@
     ],
     "cliffhanger": "Ponsel Dinda kembali merekam suara secara otomatis untuk jadwal esok malam.",
     "pilihan": []
+  },
+  "Jam Berhenti 14.07": {
+    "narator": "Raka",
+    "tokoh": [
+      {
+        "nama": "Raka",
+        "gender": "pria",
+        "usia": "dewasa",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "biru",
+        "kacamata": false
+      },
+      {
+        "nama": "Bu Siska",
+        "gender": "wanita",
+        "usia": "tua",
+        "rambut": "hijab",
+        "kulit": "terang",
+        "baju": "cokelat",
+        "kacamata": true
+      },
+      {
+        "nama": "Pak Rudi",
+        "gender": "pria",
+        "usia": "tua",
+        "rambut": "botak",
+        "kulit": "gelap",
+        "baju": "hijau",
+        "kacamata": false
+      }
+    ],
+    "ringkasan": [
+      "Part 1: Setiap hari pukul 14.07 jam di kota berhenti dan satu nama terhapus dari buku arsip tanpa diingat siapapun. Raka menyelidiki hilangnya Pak Darman yang tidak diakui warga, padahal Raka menyimpan fotonya. Saat memeriksa buku arsip lagi, Raka terkejut menemukan namanya sendiri berada di baris atas dengan tinta terhapus yang masih basah."
+    ],
+    "cliffhanger": "Nama di baris paling atas buku arsip ternyata nama Raka sendiri, dengan tinta yang masih basah.",
+    "pilihan": [
+      "Periksa laci rahasia meja",
+      "Cari bukti foto lain"
+    ]
   }
 }
