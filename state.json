@@ -125,5 +125,36 @@
     ],
     "cliffhanger": "Namaku perlahan memudar dari buku arsip, dan mulai detik ini tidak ada satu pun orang yang mengingat keberadaanku.",
     "pilihan": []
+  },
+  "Kota yang Naik Air": {
+    "narator": "Dika",
+    "tokoh": [
+      {
+        "nama": "Dika",
+        "gender": "pria",
+        "usia": "dewasa",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "abu",
+        "kacamata": false
+      },
+      {
+        "nama": "Pak RT",
+        "gender": "pria",
+        "usia": "tua",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "cokelat",
+        "kacamata": true
+      }
+    ],
+    "ringkasan": [
+      "Part 1: Dika mendapati air yang naik setinggi betis hanya dirasakan oleh dirinya, sementara Pak RT dan layar CCTV memperlihatkan jalanan kering. Dika kemudian menemukan ukiran berisi tanggal dan tinggi air di dinding luar rumahnya yang dimulai sejak 20 tahun lalu, dan ukiran tersebut terhenti tepat pada tanggal besok malam."
+    ],
+    "cliffhanger": "Kalau begitu, siapa yang mengukir tanggal besok di dindingku?",
+    "pilihan": [
+      "Gali fondasi rumah",
+      "Tanya warga lama"
+    ]
   }
 }
