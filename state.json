@@ -146,15 +146,25 @@
         "kulit": "sawo",
         "baju": "cokelat",
         "kacamata": true
+      },
+      {
+        "nama": "Bu Ratmi",
+        "gender": "wanita",
+        "usia": "tua",
+        "rambut": "hijab",
+        "kulit": "sawo",
+        "baju": "hijau",
+        "kacamata": false
       }
     ],
     "ringkasan": [
-      "Part 1: Dika mendapati air yang naik setinggi betis hanya dirasakan oleh dirinya, sementara Pak RT dan layar CCTV memperlihatkan jalanan kering. Dika kemudian menemukan ukiran berisi tanggal dan tinggi air di dinding luar rumahnya yang dimulai sejak 20 tahun lalu, dan ukiran tersebut terhenti tepat pada tanggal besok malam."
+      "Part 1: Dika mendapati air yang naik setinggi betis hanya dirasakan oleh dirinya, sementara Pak RT dan layar CCTV memperlihatkan jalanan kering. Dika kemudian menemukan ukiran berisi tanggal dan tinggi air di dinding luar rumahnya yang dimulai sejak 20 tahun lalu, dan ukiran tersebut terhenti tepat pada tanggal besok malam.",
+      "Part 2: Dika bertemu Bu Ratmi yang bercerita tentang ritus penjaga air setiap 20 tahun sekali. Meski tetangga menganggap Dika berhalusinasi, celana warga lain mulai nampak basah. Rekaman CCTV memperlihatkan keanehan visual air yang tak kasatmata, hingga Dika melihat Pak RT tenggelam sebatas leher di jalan kering sambil tersenyum dan memanggil namanya."
     ],
-    "cliffhanger": "Kalau begitu, siapa yang mengukir tanggal besok di dindingku?",
+    "cliffhanger": "Pak RT tenggelam di jalanan kering sambil menyuruh Dika menjadi penjaga air berikutnya.",
     "pilihan": [
-      "Gali fondasi rumah",
-      "Tanya warga lama"
+      "Tolong Pak RT tenggelam",
+      "Lari tinggalkan kampung"
     ]
   }
 }
