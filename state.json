@@ -164,5 +164,36 @@
     ],
     "cliffhanger": "Dika tersenyum dingin saat mendapati namanya sendiri terukir secara gaib di batu sumur sebagai penjaga air selanjutnya.",
     "pilihan": []
+  },
+  "Bos Baru Ternyata Kucing": {
+    "narator": "Bayu",
+    "tokoh": [
+      {
+        "nama": "Bayu",
+        "gender": "pria",
+        "usia": "dewasa",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "biru",
+        "kacamata": true
+      },
+      {
+        "nama": "Tari",
+        "gender": "wanita",
+        "usia": "dewasa",
+        "rambut": "hijab",
+        "kulit": "terang",
+        "baju": "kuning",
+        "kacamata": false
+      }
+    ],
+    "ringkasan": [
+      "Part 1: Bayu memulai hari pertama kerja dan terkejut mengetahui bos besarnya adalah seekor kucing gemuk bernama Pak Direktur. Mbak Tari menerjemahkan setiap keongan kucing menjadi perintah kerja yang absurd. Di akhir rapat, kucing tersebut mengeong ke arah Bayu dan Mbak Tari mengangkat Bayu menjadi juru bicara pribadi sang bos."
+    ],
+    "cliffhanger": "Pak Direktur mengeong dan Bayu mendadak ditunjuk menjadi juru bicara pribadi sang bos kucing.",
+    "pilihan": [
+      "Terjemahkan keongan bos",
+      "Tolak tugas juru bicara"
+    ]
   }
 }
