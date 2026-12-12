@@ -185,15 +185,25 @@
         "kulit": "terang",
         "baju": "kuning",
         "kacamata": false
+      },
+      {
+        "nama": "Hendra",
+        "gender": "pria",
+        "usia": "dewasa",
+        "rambut": "pendek",
+        "kulit": "terang",
+        "baju": "hitam",
+        "kacamata": false
       }
     ],
     "ringkasan": [
-      "Part 1: Bayu memulai hari pertama kerja dan terkejut mengetahui bos besarnya adalah seekor kucing gemuk bernama Pak Direktur. Mbak Tari menerjemahkan setiap keongan kucing menjadi perintah kerja yang absurd. Di akhir rapat, kucing tersebut mengeong ke arah Bayu dan Mbak Tari mengangkat Bayu menjadi juru bicara pribadi sang bos."
+      "Part 1: Bayu memulai hari pertama kerja dan terkejut mengetahui bos besarnya adalah seekor kucing gemuk bernama Pak Direktur. Mbak Tari menerjemahkan setiap keongan kucing menjadi perintah kerja yang absurd. Di akhir rapat, kucing tersebut mengeong ke arah Bayu dan Mbak Tari mengangkat Bayu menjadi juru bicara pribadi sang bos.",
+      "Part 2: Bayu dipaksa menerjemahkan eongan Pak Direktur saat rapat kontrak dengan Pak Hendra. Mbak Tari menambahi syarat aneh seperti biskuit salmon dan usap dagu. Ketika Pak Hendra hendak tanda tangan, kucing itu malah menyenggol gelas kopi ke laptop klien."
     ],
-    "cliffhanger": "Pak Direktur mengeong dan Bayu mendadak ditunjuk menjadi juru bicara pribadi sang bos kucing.",
+    "cliffhanger": "Pak Direktur mendadak menjatuhkan gelas kopi panas tepat ke arah laptop mahal milik klien.",
     "pilihan": [
-      "Terjemahkan keongan bos",
-      "Tolak tugas juru bicara"
+      "Tutup laptop klien cepat",
+      "Pura-pura tidak lihat"
     ]
   }
 }
