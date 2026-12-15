@@ -203,5 +203,45 @@
     ],
     "cliffhanger": "Bos asli bersin tanpa henti sementara kucingnya justru nyaman tidur di pangkuan klien.",
     "pilihan": []
+  },
+  "Tur Salah Bus": {
+    "narator": "Yono",
+    "tokoh": [
+      {
+        "nama": "Yono",
+        "gender": "pria",
+        "usia": "dewasa",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "biru",
+        "kacamata": false
+      },
+      {
+        "nama": "Pak Yudi",
+        "gender": "pria",
+        "usia": "tua",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "kuning",
+        "kacamata": true
+      },
+      {
+        "nama": "Bu Wati",
+        "gender": "wanita",
+        "usia": "tua",
+        "rambut": "hijab",
+        "kulit": "terang",
+        "baju": "merah",
+        "kacamata": false
+      }
+    ],
+    "ringkasan": [
+      "Part 1: Pak Yudi membawa rombongan turis yang berniat liburan ke pantai, namun bus justru masuk ke area banjir. Pak Yudi tetap berusaha bersikap optimis dengan mengklaim banjir tersebut sebagai bagian dari wahana tur. Bu Wati mengamuk saat sandal jepitnya hanyut dan ikan lele berenang di dalam bus. Situasi semakin kacau ketika bus justru mulai mengapung."
+    ],
+    "cliffhanger": "Bus turis terangkat dari jalanan dan mulai mengapung layaknya perahu.",
+    "pilihan": [
+      "Buka pintu bus",
+      "Naik ke atap"
+    ]
   }
 }
