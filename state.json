@@ -233,15 +233,25 @@
         "kulit": "terang",
         "baju": "merah",
         "kacamata": false
+      },
+      {
+        "nama": "Pak Joko",
+        "gender": "pria",
+        "usia": "tua",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "hijau",
+        "kacamata": false
       }
     ],
     "ringkasan": [
-      "Part 1: Pak Yudi membawa rombongan turis yang berniat liburan ke pantai, namun bus justru masuk ke area banjir. Pak Yudi tetap berusaha bersikap optimis dengan mengklaim banjir tersebut sebagai bagian dari wahana tur. Bu Wati mengamuk saat sandal jepitnya hanyut dan ikan lele berenang di dalam bus. Situasi semakin kacau ketika bus justru mulai mengapung."
+      "Part 1: Pak Yudi membawa rombongan turis yang berniat liburan ke pantai, namun bus justru masuk ke area banjir. Pak Yudi tetap berusaha bersikap optimis dengan mengklaim banjir tersebut sebagai bagian dari wahana tur. Bu Wati mengamuk saat sandal jepitnya hanyut dan ikan lele berenang di dalam bus. Situasi semakin kacau ketika bus justru mulai mengapung.",
+      "Part 2: Bus turis yang mengapung di air banjir dikira kapal feri oleh warga sekitar. Pak Yudi menyamar menjadi nakhoda kapal dan memungut ongkos penyeberangan dari warga desa. Situasi semakin semrawut saat seluruh bus terisi penuh warga dan barang belanjaan pasar."
     ],
-    "cliffhanger": "Bus turis terangkat dari jalanan dan mulai mengapung layaknya perahu.",
+    "cliffhanger": "Seekor ayam jantan hidup lepas dan melompat memegang kemudi bus.",
     "pilihan": [
-      "Buka pintu bus",
-      "Naik ke atap"
+      "Tangkap ayam berkokok",
+      "Lompat dari bus"
     ]
   }
 }
