@@ -251,5 +251,36 @@
     ],
     "cliffhanger": "Tur sehari Pak Yudi resmi berubah menjadi perjalanan maraton dua puluh dua hari yang penuh keajaiban absurd.",
     "pilihan": []
+  },
+  "Warisan Ibu Tiri": {
+    "narator": "Sinta",
+    "tokoh": [
+      {
+        "nama": "Sinta",
+        "gender": "wanita",
+        "usia": "dewasa",
+        "rambut": "kuncir",
+        "kulit": "sawo",
+        "baju": "biru",
+        "kacamata": false
+      },
+      {
+        "nama": "Bu Lastri",
+        "gender": "wanita",
+        "usia": "tua",
+        "rambut": "hijab",
+        "kulit": "sawo",
+        "baju": "hijau",
+        "kacamata": false
+      }
+    ],
+    "ringkasan": [
+      "Part 1: Sinta menemukan surat wasiat kedua yang disembunyikan di dalam radio tua milik almarhum ayahnya. Surat tersebut menunjukkan nama Bu Lastri dicoret, namun bagian bawahnya telah robek. Bu Lastri kemudian bersikap sangat manis, namun Sinta melihat potongan kertas yang hilang terselip di tas ibu tirinya."
+    ],
+    "cliffhanger": "Sobekan surat wasiat yang hilang ada di tas Bu Lastri.",
+    "pilihan": [
+      "Rebut tas Bu Lastri",
+      "Pura-pura tidak tahu"
+    ]
   }
 }
