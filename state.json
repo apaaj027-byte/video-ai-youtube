@@ -272,15 +272,25 @@
         "kulit": "sawo",
         "baju": "hijau",
         "kacamata": false
+      },
+      {
+        "nama": "Pak Karyo",
+        "gender": "pria",
+        "usia": "tua",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "cokelat",
+        "kacamata": false
       }
     ],
     "ringkasan": [
-      "Part 1: Sinta menemukan surat wasiat kedua yang disembunyikan di dalam radio tua milik almarhum ayahnya. Surat tersebut menunjukkan nama Bu Lastri dicoret, namun bagian bawahnya telah robek. Bu Lastri kemudian bersikap sangat manis, namun Sinta melihat potongan kertas yang hilang terselip di tas ibu tirinya."
+      "Part 1: Sinta menemukan surat wasiat kedua yang disembunyikan di dalam radio tua milik almarhum ayahnya. Surat tersebut menunjukkan nama Bu Lastri dicoret, namun bagian bawahnya telah robek. Bu Lastri kemudian bersikap sangat manis, namun Sinta melihat potongan kertas yang hilang terselip di tas ibu tirinya.",
+      "Part 2: Sinta mendatangi Pak Karyo untuk menanyakan surat wasiat asli milik almarhum Ayah. Pak Karyo yang ketakutan membocorkan rahasia besar bahwa Sinta sebenarnya memiliki seorang adik. Saat Sinta kembali ke rumah, Bu Lastri menguncinya di dalam rumah dari luar."
     ],
-    "cliffhanger": "Sobekan surat wasiat yang hilang ada di tas Bu Lastri.",
+    "cliffhanger": "Bu Lastri mengunci pintu rumah dari luar dan mengurung Sinta di dalam.",
     "pilihan": [
-      "Rebut tas Bu Lastri",
-      "Pura-pura tidak tahu"
+      "Mendobrak pintu kayu",
+      "Mencari jalan lewat jendela"
     ]
   }
 }
