@@ -281,16 +281,23 @@
         "kulit": "sawo",
         "baju": "cokelat",
         "kacamata": false
+      },
+      {
+        "nama": "Raka",
+        "gender": "pria",
+        "usia": "anak",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "merah",
+        "kacamata": false
       }
     ],
     "ringkasan": [
       "Part 1: Sinta menemukan surat wasiat kedua yang disembunyikan di dalam radio tua milik almarhum ayahnya. Surat tersebut menunjukkan nama Bu Lastri dicoret, namun bagian bawahnya telah robek. Bu Lastri kemudian bersikap sangat manis, namun Sinta melihat potongan kertas yang hilang terselip di tas ibu tirinya.",
-      "Part 2: Sinta mendatangi Pak Karyo untuk menanyakan surat wasiat asli milik almarhum Ayah. Pak Karyo yang ketakutan membocorkan rahasia besar bahwa Sinta sebenarnya memiliki seorang adik. Saat Sinta kembali ke rumah, Bu Lastri menguncinya di dalam rumah dari luar."
+      "Part 2: Sinta mendatangi Pak Karyo untuk menanyakan surat wasiat asli milik almarhum Ayah. Pak Karyo yang ketakutan membocorkan rahasia besar bahwa Sinta sebenarnya memiliki seorang adik. Saat Sinta kembali ke rumah, Bu Lastri menguncinya di dalam rumah dari luar.",
+      "Part 3: Sinta menemukan Raka, adik kandungnya yang selama ini dirawat Bu Lastri secara sembunyi-sembunyi. Bu Lastri akhirnya menjelaskan bahwa ia sengaja menyembunyikan Raka dan berpura-pura menguasai harta demi menyelamatkan keluarga dari ancaman paman mereka yang serakah. Sinta menyadari kebaikan tulus ibu tirinya dan mereka bertiga akhirnya bersatu kembali."
     ],
-    "cliffhanger": "Bu Lastri mengunci pintu rumah dari luar dan mengurung Sinta di dalam.",
-    "pilihan": [
-      "Mendobrak pintu kayu",
-      "Mencari jalan lewat jendela"
-    ]
+    "cliffhanger": "Keluarga kecil itu kini bersatu penuh kehangatan tanpa ada rahasia lagi di antara mereka.",
+    "pilihan": []
   }
 }
