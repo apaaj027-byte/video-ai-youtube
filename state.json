@@ -299,5 +299,45 @@
     ],
     "cliffhanger": "Keluarga kecil itu kini bersatu penuh kehangatan tanpa ada rahasia lagi di antara mereka.",
     "pilihan": []
+  },
+  "Lift Terjebak 60 Menit": {
+    "narator": "Rudi",
+    "tokoh": [
+      {
+        "nama": "Rudi",
+        "gender": "pria",
+        "usia": "dewasa",
+        "rambut": "pendek",
+        "kulit": "sawo",
+        "baju": "abu",
+        "kacamata": false
+      },
+      {
+        "nama": "Maya",
+        "gender": "wanita",
+        "usia": "dewasa",
+        "rambut": "kuncir",
+        "kulit": "terang",
+        "baju": "merah",
+        "kacamata": false
+      },
+      {
+        "nama": "Pak Haris",
+        "gender": "pria",
+        "usia": "tua",
+        "rambut": "botak",
+        "kulit": "sawo",
+        "baju": "cokelat",
+        "kacamata": true
+      }
+    ],
+    "ringkasan": [
+      "Part 1: Rudi, Maya, dan Pak Haris terjebak di dalam lift gedung kantor yang mendadak mati listrik dengan sisa oksigen 60 menit. Setelah saling mencurigai alasan keberadaan masing-masing, telepon darurat berdering dan menyebutkan nama mereka serta menyatakan salah satu dari mereka yang menghentikan lift. Rudi sangat terkejut saat ponselnya menampilkan rekaman video dirinya menekan tombol stop."
+    ],
+    "cliffhanger": "Ponsel Rudi menampilkan rekaman video dirinya sendiri yang menekan tombol berhenti lift.",
+    "pilihan": [
+      "Jelaskan isi video ponsel",
+      "Tuduh orang lain sabotase"
+    ]
   }
 }
