@@ -332,12 +332,13 @@
       }
     ],
     "ringkasan": [
-      "Part 1: Rudi, Maya, dan Pak Haris terjebak di dalam lift gedung kantor yang mendadak mati listrik dengan sisa oksigen 60 menit. Setelah saling mencurigai alasan keberadaan masing-masing, telepon darurat berdering dan menyebutkan nama mereka serta menyatakan salah satu dari mereka yang menghentikan lift. Rudi sangat terkejut saat ponselnya menampilkan rekaman video dirinya menekan tombol stop."
+      "Part 1: Rudi, Maya, dan Pak Haris terjebak di dalam lift gedung kantor yang mendadak mati listrik dengan sisa oksigen 60 menit. Setelah saling mencurigai alasan keberadaan masing-masing, telepon darurat berdering dan menyebutkan nama mereka serta menyatakan salah satu dari mereka yang menghentikan lift. Rudi sangat terkejut saat ponselnya menampilkan rekaman video dirinya menekan tombol stop.",
+      "Part 2: Ketegangan meningkat saat Rudi membantah rekaman video dan Pak Haris mengakui identitas aslinya sebagai teknisi lift. Maya menemukan panel tersembunyi di langit-langit yang berisi kamera rahasia dan pesan misterius tentang pembohong di antara mereka."
     ],
-    "cliffhanger": "Ponsel Rudi menampilkan rekaman video dirinya sendiri yang menekan tombol berhenti lift.",
+    "cliffhanger": "Di balik panel langit-langit terdapat kamera tersembunyi dengan ukiran pesan 'Siapa di antara kalian yang berbohong?'.",
     "pilihan": [
-      "Jelaskan isi video ponsel",
-      "Tuduh orang lain sabotase"
+      "Curigai Pak Haris",
+      "Curigai Maya"
     ]
   }
 }
