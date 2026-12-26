@@ -338,5 +338,36 @@
     ],
     "cliffhanger": "Pintu lift terbuka lebar memperlihatkan lorong lantai tiga belas yang seharusnya tidak pernah ada.",
     "pilihan": []
+  },
+  "Pantangan Sumur Tua": {
+    "narator": "Dewi",
+    "tokoh": [
+      {
+        "nama": "Dewi",
+        "gender": "wanita",
+        "usia": "dewasa",
+        "rambut": "kuncir",
+        "kulit": "terang",
+        "baju": "merah",
+        "kacamata": false
+      },
+      {
+        "nama": "Nenek",
+        "gender": "wanita",
+        "usia": "tua",
+        "rambut": "hijab",
+        "kulit": "sawo",
+        "baju": "cokelat",
+        "kacamata": false
+      }
+    ],
+    "ringkasan": [
+      "Part 1: Dewi melanggar pantangan dengan merekam sumur tua di Desa Alit setelah magrib. Saat melempar batu, sumur membalas gema menyebut nama Neneknya. Nenek marah besar dan menyuruhnya menghapus video tersebut, namun saat Dewi membuka ponsel, video satu menit itu berubah durasinya menjadi satu jam."
+    ],
+    "cliffhanger": "Durasi video di ponsel Dewi mendadak berubah menjadi satu jam padahal ia hanya merekam semenit.",
+    "pilihan": [
+      "Putar video satu jam",
+      "Langsung hapus file video"
+    ]
   }
 }
